@@ -6,13 +6,13 @@ Start Time: 10.00 pm
 
 End Time: 11.30 pm
 
-# Decisions:
+# Decisions
 
 1. Programming Language: Python
 2. Framework: Django
 3. Research at least two coding standards
 
-# Actions:
+# Actions
 
 1. Choose coding standards
 2. Select documentation tool
