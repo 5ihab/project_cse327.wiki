@@ -20,6 +20,6 @@ End Time: 11.30 pm
 
 | Actions | Allocated team members | Deadline |
 |---|---|----|
-|Documentation Tools| SM, SS| 09/10/2024 |
-|Coding Standards | SH.NM| 09/10/2024|
+|Documentation Tools| SM, SH| 09/10/2024 |
+|Coding Standards | SS.NM| 09/10/2024|
 
