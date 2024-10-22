@@ -1,7 +1,25 @@
-Date/ Location: 12-Oct-2024, Google Meet
+Date/ Location: 30-Sept-2024, Google Meet
 
-Attendees : 
+Attendees: Sihab Mahmud(SM), Soleman Hossain(SH), M Shamimul Haque Mondal Shimul(SS), Nafis Mahmud(NM)
 
-Start Time : 
+Start Time: 10.00 pm
 
-End Time : 
+End Time: 11.30 pm
+
+# Decisions:
+
+1. Programming Language: Python
+2. Framework: Django
+3. Research at least two coding standards
+
+# Actions:
+
+1. Choose coding standards
+2. Select documentation tool
+
+
+| Actions | Allocated team members | Deadline |
+|---|---|----|
+|Documentation Tools| SM, SS| 07/10/2024 |
+|Coding Standards | SH.NM| 07/10/2024|
+
