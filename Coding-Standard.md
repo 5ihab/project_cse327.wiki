@@ -1,7 +1,7 @@
 # Coding Standards (Python)
 
 ## Variable Names:
-* Format: Variables should be named in lowercase with underscores between words.
+* Format: Variables should be named in lowercase with underscores between words (**_Snake Case_**).
 * Boolean Variables: Use prefixes like is_, has_, and have_ when naming Booleans to indicate predicates.
 * Examples:
 * price_of_fakibaji_in_nsu
@@ -16,23 +16,23 @@
 * TOTAL_ITEMS
 
 ## Method Names:
-* Format: Methods should also be in lowercase with underscores between words.
+* Format: Methods should also be in lowercase with underscores between words (**_Snake Case_**).
 * Example:
 * def calculate_total(): print("Calculates total")
 
 ## Package and Module Names:
-* Format: Names should be short and lowercase. If multiple words are necessary, underscores should be used.
+* Format: Names should be short and lowercase. If multiple words are necessary, underscores should be used (**_Snake Case_**).
 * Examples:
 * utilities
 * data_processing
 
 ## Class Names:
-* Format: Use PascalCase (or CapWords) for class names.
+* Format: Use **_PascalCase_** (or CapWords) for class names.
 * Example:
 * class ShoppingCart def init(self, items): self.items = items
 
 ## Exception Names:
-* Convention: Since exceptions are classes, use the PascalCase format. Include the suffix "Error" if the exception class represents an error.
+* Convention: Since exceptions are classes, use the **_PascalCase_** format. Include the suffix "Error" if the exception class represents an error.
 * Example:
 * class DatabaseError(Exception): pass
 
