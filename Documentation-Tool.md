@@ -1,5 +1,4 @@
 # Documentation tool
-## Steps to follow:
 
 Step 1: Install Sphinx (`pip install sphinx`)
 
