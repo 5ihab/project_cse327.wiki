@@ -1,4 +1,4 @@
-Date/ Location : 
+Date/ Location: 12-Oct-2024, Google Meet
 
 Attendees : 
 
