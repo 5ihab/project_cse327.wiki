@@ -1,4 +1,4 @@
-Date/ Location: 30-Sept-2024, Google Meet
+Date/ Location: 01-Oct-2024, Google Meet
 
 Attendees: Sihab Mahmud(SM), Soleman Hossain(SH), M Shamimul Haque Mondal Shimul(SS), Nafis Mahmud(NM)
 
@@ -20,6 +20,6 @@ End Time: 11.30 pm
 
 | Actions | Allocated team members | Deadline |
 |---|---|----|
-|Documentation Tools| SM, SS| 07/10/2024 |
-|Coding Standards | SH.NM| 07/10/2024|
+|Documentation Tools| SM, SS| 09/10/2024 |
+|Coding Standards | SH.NM| 09/10/2024|
 
