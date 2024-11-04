@@ -1,4 +1,5 @@
-Date/Location: 4th November,2024; Google Meet
+Date/Location: 4th November,2024; Discord
+
 
 # Information Updates/Reminders
 
