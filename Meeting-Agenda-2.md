@@ -1,7 +1,7 @@
 Date/Location: 4th November,2024; Discord
 
 
-# Information Updates/Reminders
+ Information Updates/Reminders
 
 * This week we are going to work on designing the class diagram
 * Work on the registration page
