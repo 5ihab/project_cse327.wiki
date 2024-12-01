@@ -1,6 +1,7 @@
-**MVC Architecture Pattern
+**MVC Architecture Pattern**
+
 ***
-**
+
 ![image](https://github.com/user-attachments/assets/9b80f861-9840-4435-b747-1740891ebb44)
 
 
