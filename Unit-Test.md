@@ -18,6 +18,6 @@
 
 * A test suite is a collection of test cases or other test suites. It allows developers to group tests logically, enabling the execution of related tests together.
 
-* `suite = unittest.TestSuite()
+`suite = unittest.TestSuite()
 suite.addTest(MyTestCase('test_method'))
 `
