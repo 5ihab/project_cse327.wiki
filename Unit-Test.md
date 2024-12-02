@@ -18,6 +18,28 @@
 
 * A test suite is a collection of test cases or other test suites. It allows developers to group tests logically, enabling the execution of related tests together.
 
-`suite = unittest.TestSuite()
-suite.addTest(MyTestCase('test_method'))
+# Test Runner
+
+* A test runner is responsible for executing tests and reporting the results. The most commonly used runner is unittest.TextTestRunner, which outputs results to the console.
+
+# Basic Example 
+
+`import unittest
+
+def add(a, b):
+    return a + b
+
+class TestMathOperations(unittest.TestCase):
+    def setUp(self):
+        print("Setting up the test...")
+
+    def tearDown(self):
+        print("Cleaning up after the test...")
+
+    def test_add(self):
+        self.assertEqual(add(1, 2), 3)  # Pass
+        self.assertNotEqual(add(1, 1), 3)  # Pass
+
+if __name__ == "__main__":
+    unittest.main()
 `
